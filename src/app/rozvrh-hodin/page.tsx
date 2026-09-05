@@ -7,7 +7,7 @@ export const metadata = metadataFor("rozvrh-hodin");
 
 export default function Page() {
   return (
-    <PageFrame title="Rozvrh hodin" path="/rozvrh-hodin/">
+    <PageFrame title="Rozvrh kurzů plavání v Brně" path="/rozvrh-hodin/">
       <p>
         <strong>{season.scheduleTitle}</strong>
       </p>

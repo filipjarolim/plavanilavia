@@ -25,8 +25,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
     default:
-      "Plavání Lavia Brno | Plavecká škola Lavia — kurzy pro všechny věkové kategorie",
-    template: "%s | Plavání Lavia Brno",
+      "Plavecká škola Lavia Brno | Kurzy plavání pro děti a dospělé",
+    template: "%s | Plavecká škola Lavia Brno",
   },
   description: home.description,
   applicationName: site.name,

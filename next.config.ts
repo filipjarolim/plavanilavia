@@ -4,6 +4,14 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   poweredByHeader: false,
   reactStrictMode: true,
+  experimental: {
+    serverActions: {
+      allowedOrigins: [
+        "plavanilaviabrno.cz",
+        "www.plavanilaviabrno.cz",
+      ],
+    },
+  },
   async headers() {
     return [
       {

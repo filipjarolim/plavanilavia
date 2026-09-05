@@ -44,7 +44,7 @@ export function JsonLd() {
           name: "Brno",
         },
         description:
-          "Kurzy plavání pro děti i dospělé v Brně. Malé skupinky, výuka hrou. Od roku 1995.",
+          "Plavecká škola Lavia Brno — výuka a kurzy plavání v Brně pro děti i dospělé. Malé skupinky, výuka hrou. Od roku 1995.",
         location: [
           {
             "@type": "SportsActivityLocation",

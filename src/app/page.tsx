@@ -14,10 +14,12 @@ export default function HomePage() {
         <div className="wrap intro-grid">
           <div>
             <p className="eyebrow">Brno · od roku {site.since}</p>
-            <h1 className="display">Plavecká škola Lavia</h1>
+            <h1 className="display">
+              Plavecká škola Lavia Brno – kurzy plavání pro děti i dospělé
+            </h1>
             <p className="lead">
-              Kurzy pro děti i dospělé. Malé skupinky, výuka hrou. Bazén se
-              slanou vodou na ZŠ Horní.
+              Kurzy plavání v Brně pro děti i dospělé. Malé skupinky, výuka
+              hrou. Bazén se slanou vodou na ZŠ Horní.
             </p>
             <div className="intro-actions">
               <Link href="/prihlaska" className="btn">

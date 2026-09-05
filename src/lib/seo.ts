@@ -6,63 +6,63 @@ export const pageSeo = {
     path: "/",
     title: {
       absolute:
-        "Plavání Lavia Brno | Plavecká škola Lavia — kurzy pro všechny věkové kategorie",
+        "Plavecká škola Lavia Brno | Kurzy plavání pro děti a dospělé",
     },
     description:
-      "Plavecká škola Lavia v Brně od roku 1995. Kurzy plavání pro děti i dospělé v malých skupinkách, výuka hrou. Bazén ZŠ Horní se slanou vodou.",
+      "Plavecká škola Lavia v Brně. Kurzy plavání pro děti i dospělé od začátečníků po kondiční plavce. Výuka v malých skupinkách na ZŠ Horní se slanou vodou.",
   },
   "plavani-deti": {
     path: "/plavani-deti/",
-    title: "Plavání dětí",
+    title: "Plavání pro děti v Brně",
     description:
-      "Kurzy plavání pro děti v Brně: Čolci, Žabky, Želvy a Delfíni KVR. Malé skupinky, výuka hrou, bezplatná zkušební lekce. PŠ Lavia.",
+      "Kurzy plavání pro děti v Brně — Čolci, Žabky, Želvy a Delfíni KVR. Malé skupinky, výuka hrou, bezplatná zkušební lekce. Plavecká škola Lavia.",
   },
   "plavani-dospelych": {
     path: "/plavani-dospelych/",
-    title: "Plavání pro dospělé",
+    title: "Plavání a zdokonalovací kurzy pro dospělé v Brně",
     description:
-      "Lekce plavání pro dospělé ve čtvrtek na ZŠ Horní v Brně. Individuální přístup, slaná voda. Plavecká škola Lavia.",
-  },
-  blog: {
-    path: "/blog/",
-    title: "Blog",
-    description: "Aktuality plavecké školy Lavia v Brně.",
+      "Kurzy plavání pro dospělé v Brně — čtvrtek na ZŠ Horní, slaná voda, individuální přístup. Plavecká škola Lavia.",
   },
   "nazory-klientu": {
     path: "/nazory-klientu/",
     title: "Názory klientů",
     description:
-      "Ohlasy rodičů a dospělých na kurzy plavání PŠ Lavia v Brně. Výuka hrou, malé skupinky, instruktoři.",
+      "Ohlasy rodičů a dospělých na kurzy plavání v Brně — Plavecká škola Lavia. Výuka hrou, malé skupinky, instruktoři.",
+  },
+  blog: {
+    path: "/blog/",
+    title: "Blog",
+    description: "Aktuality plavecké školy Lavia Brno — kurzy plavání a novinky ze školy.",
   },
   kurzovne: {
     path: "/kurzovne/",
-    title: "Kurzovné",
+    title: "Kurzovné — kurzy plavání Brno",
     description:
-      "Kurzovné PŠ Lavia pro školní rok 2026/2027: 4 290 Kč za pololetí, záloha 2 300 Kč. Příspěvky pojišťoven, Benefit plus a rodičovské vouchery.",
+      "Ceník kurzů plavání v Brně — PŠ Lavia 2026/2027: 4 290 Kč za pololetí, záloha 2 300 Kč. Příspěvky pojišťoven, Benefit plus a rodičovské vouchery.",
   },
   prihlaska: {
     path: "/prihlaska/",
-    title: "Přihláška",
+    title: "Přihláška na kurzy plavání v Brně",
     description:
-      "Přihláška do kurzu plavání PŠ Lavia Brno. Jméno dítěte, skupinka, termín a kontakt na zákonného zástupce.",
+      "Přihláška na kurzy plavání v Brně — Plavecká škola Lavia. Jméno dítěte, skupinka, termín a kontakt na zákonného zástupce.",
   },
   kontakt: {
     path: "/kontakt/",
     title: "Kontakt",
     description:
-      "Plavecká škola Lavia, Hana Ptáčková Vlková, Grohova 5, Brno. Telefon 603 543 597, e-mail info@plavanilaviabrno.cz.",
+      "Kontakt na plaveckou školu Lavia Brno — Hana Ptáčková Vlková, Grohova 5. Telefon 603 543 597, e-mail info@plavanilaviabrno.cz.",
   },
   "rozvrh-hodin": {
     path: "/rozvrh-hodin/",
-    title: "Rozvrh hodin",
+    title: "Rozvrh kurzů plavání v Brně",
     description:
-      "Rozvrh kurzů plavání PŠ Lavia 2026/2027: úterý a čtvrtek na ZŠ Horní v Brně. Čolci, Žabky, Delfíni KVR, kondice. Volná místa.",
+      "Rozvrh kurzů plavání v Brně — PŠ Lavia 2026/2027, úterý a čtvrtek na ZŠ Horní. Čolci, Žabky, Delfíni KVR, kondice. Volná místa.",
   },
   instruktori: {
     path: "/instruktori/",
     title: "Instruktoři",
     description:
-      "Instruktoři a trenéři plavecké školy Lavia v Brně. Metodika Plavání hrou, Hana Ptáčková Vlková.",
+      "Instruktoři a trenéři plavecké školy Lavia Brno. Metodika Plavání hrou, Hana Ptáčková Vlková.",
   },
   pravidla: {
     path: "/pravidla/",
@@ -74,13 +74,13 @@ export const pageSeo = {
     path: "/organizace-pololeti/",
     title: "Organizace pololetí",
     description:
-      "Termíny pololetí a dny, kdy PŠ Lavia v Brně neplave — prázdniny a přestávky v sezóně.",
+      "Termíny pololetí a dny, kdy plavecká škola Lavia v Brně neplave — prázdniny a přestávky v sezóně.",
   },
   "mista-kde-plaveme": {
     path: "/mista-kde-plaveme/",
     title: "Místa kde plaveme",
     description:
-      "Bazény PŠ Lavia: ZŠ Horní 16 (slaná voda) a ZŠ Jasanová 2 v Brně-Jundrově. Rozměry a hloubka.",
+      "Bazény plavecké školy Lavia Brno: ZŠ Horní 16 (slaná voda) a ZŠ Jasanová 2 v Brně-Jundrově. Rozměry a hloubka.",
   },
 } as const;
 

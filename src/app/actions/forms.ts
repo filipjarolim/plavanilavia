@@ -49,7 +49,8 @@ async function sendMail(subject: string, body: string, replyTo?: string) {
 
   const to = recipients();
   const from =
-    process.env.FORM_FROM ?? "Plavecká škola Lavia <beth.t@example.com>";
+    process.env.FORM_FROM ??
+    "Plavecká škola Lavia <onboarding@resend.dev>";
 
   const res = await fetch("https://api.resend.com/emails", {
     method: "POST",
@@ -67,6 +68,8 @@ async function sendMail(subject: string, body: string, replyTo?: string) {
   });
 
   if (!res.ok) {
+    const detail = await res.text().catch(() => "");
+    console.error("Resend send failed", res.status, detail);
     return {
       ok: false as const,
       message:

@@ -6,7 +6,10 @@ export const metadata = metadataFor("plavani-dospelych");
 
 export default function Page() {
   return (
-    <PageFrame title="Plavání pro dospělé" path="/plavani-dospelych/">
+    <PageFrame
+      title="Plavání a zdokonalovací kurzy pro dospělé v Brně"
+      path="/plavani-dospelych/"
+    >
       <p>
         Pravidelné lekce pro dospělé probíhají ve čtvrtek od{" "}
         {season.adults.time} v bazénu {season.adults.venue}, který je pro výuku

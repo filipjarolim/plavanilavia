@@ -6,7 +6,7 @@ export const metadata = metadataFor("plavani-deti");
 
 export default function Page() {
   return (
-    <PageFrame title="Plavání dětí" path="/plavani-deti/">
+    <PageFrame title="Plavání pro děti v Brně" path="/plavani-deti/">
       <p>
         Výuka v naší plavecké škole je vedena hravou formou, počítáme s různou
         pokročilostí i začátečníky každého věku. Naším cílem je naučit děti
