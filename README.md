@@ -13,16 +13,22 @@ Otevřít [http://localhost:3000](http://localhost:3000). Produkční build: `np
 
 ## Změna obsahu
 
-Ceny, termíny, záloha a rozvrh jsou v `src/content/season.ts`. Texty školy, kontakty a menu v `src/lib/site.ts`. Po `git push` Vercel web sám přestaví.
+Ceny, termíny, záloha a rozvrh jsou v `src/content/season.json`. Texty školy, kontakty a menu v `src/lib/site.ts`.
+
+Škola může stejná data upravovat na `/admin/` (heslo + uložení přes GitHub, **bez placené databáze**). Po uložení Vercel web přestaví.
 
 ## Formuláře (bez databáze)
 
 Přihláška a kontakt posílají e-mail přes [Resend](https://resend.com). V Vercelu nastavte:
 
 - `RESEND_API_KEY`
-- `FORM_TO` — výchozí `vlkovah@seznam.cz` (lze více adres oddělených čárkou)
-- `FORM_FROM` — po ověření domény např. `Plavecká škola Lavia <info@plavanilaviabrno.cz>`
+- `FORM_TO` — `info@plavanilaviabrno.cz,vlkovah@seznam.cz` (první = hlavní)
+- `FORM_FROM` — `Plavecká škola Lavia <info@plavanilaviabrno.cz>`
 - `GOOGLE_SHEETS_WEBHOOK_URL` — volitelně webhook do Google Tabulky
+- `ADMIN_PASSWORD` — heslo do `/admin/`
+- `GITHUB_TOKEN` — token s právem zapisovat do repa (Contents), aby admin mohl ukládat
+- `GITHUB_REPO` — výchozí `filipjarolim/plavanilavia`
+- `GITHUB_BRANCH` — výchozí `main`
 
 Bez `RESEND_API_KEY` formulář návštěvníkovi řekne, ať napíše e-mail ručně.
 

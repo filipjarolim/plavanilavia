@@ -6,7 +6,7 @@ export const site = {
   phone: "603 543 597",
   phoneHref: "tel:+420603543597",
   email: "info@plavanilaviabrno.cz",
-  formEmail: "vlkovah@seznam.cz",
+  formEmail: "info@plavanilaviabrno.cz",
   person: "Hana Ptáčková Vlková",
   address: {
     street: "Grohova 5",
