@@ -60,41 +60,43 @@
     {
       "group": "Žabky (4–6 let)",
       "tuesday": [
-        "17.00–17.45, obsazeno",
+        "17.00–17.45, 0 míst",
         "17.45–18.30, 2 místa"
       ],
       "thursday": [
-        "17.00–17.45, 1 místo",
-        "17.45–18.30, 4 místa"
+        "17.00–17.45,  0 míst",
+        "17.45–18.30, 1 místo"
       ]
     },
     {
       "group": "Delfíni KVR (6–12 let)",
       "tuesday": [
-        "17.00–17.45, 3 místa",
-        "17.45–18.30, 2 místa"
+        "17.00–17.45, 1 míst0",
+        "17.45–18.30, 0 míst"
       ],
       "thursday": [
-        "17.00–17.45, 4 místa",
-        "17.45–18.30, 4 místa"
+        "17.00–17.45, 0 míst",
+        "17.45–18.30, 0 míst"
       ]
     },
     {
       "group": "Kondiční KVR",
       "tuesday": [
-        "17.45–18.30, 3 místa"
+        "17.45–18.30, 2 místa"
       ],
       "thursday": [
-        "17.45–18.30, 5 míst"
+        "17.45–18.30, 0 míst"
       ]
     },
     {
       "group": "Kondiční dospělí",
       "tuesday": [
-        "17.45–18.30"
+        "17.00 - 17.45",
+        "jednotlivé vstupy po objednání"
       ],
       "thursday": [
-        "—"
+        "17.00 - 18.30",
+        "jednotlivé vstupy po objednání"
       ]
     }
   ],
