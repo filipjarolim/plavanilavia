@@ -16,8 +16,12 @@
           "name": "podzimní prázdniny"
         },
         {
+          "dates": "17.11.2026                             státní svátek",
+          "name": ""
+        },
+        {
           "dates": "14. 12. 2026 – 3. 1. 2027",
-          "name": "vánoční prázdniny"
+          "name": "Vánoční prázdniny"
         }
       ]
     },
@@ -32,7 +36,7 @@
         },
         {
           "dates": "25. 3. 2027",
-          "name": "velikonoční prázdniny (čtvrtek)"
+          "name": "Velikonoční prázdniny (čtvrtek)"
         }
       ]
     }
